@@ -54,7 +54,7 @@ if P is not None:
 verboden = [
     (re.compile(r"docs\.google\.com/spreadsheets"), "link naar een Google Sheet"),
     (re.compile(r"TURNSTILE_SECRET\s*[:=]\s*['\"][^'\"]+"), "Turnstile-geheim"),
-    (re.compile(r"\b0x4AAAAAAA[A-Za-z0-9_-]{24,}\b"), "iets dat op een geheime Turnstile-sleutel lijkt"),
+    (re.compile(r"\b0x4AAAA[A-Za-z0-9_-]{26,}"), "iets dat op een geheime Turnstile-sleutel lijkt"),
     (re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"), "privésleutel"),
     (re.compile(r"\b(?:ghp|gho|github_pat)_[A-Za-z0-9_]{20,}"), "GitHub-token"),
     (re.compile(r"AIza[0-9A-Za-z_-]{30,}"), "Google API-sleutel"),
