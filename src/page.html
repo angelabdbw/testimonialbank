@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Deel jouw ervaring · Angela Bruine de Bruin</title>
+<meta name="description" content="Deel in een paar minuten jouw ervaring met Angela Bruine de Bruin.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#273855">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; base-uri 'none'; form-action 'none'">
+<meta property="og:title" content="Jouw verhaal kan een andere vrouw helpen ❤️">
+<meta property="og:description" content="Deel in een paar minuten jouw ervaring met Angela Bruine de Bruin.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23273855'/%3E%3Cpath d='M32 47s-14-8.6-14-18.2C18 23.4 21.7 20 26 20c2.7 0 4.8 1.4 6 3.4 1.2-2 3.3-3.4 6-3.4 4.3 0 8 3.4 8 8.8C46 38.4 32 47 32 47z' fill='%23EF4E91'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/inter-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="app">
+  <header class="hero">
+    <span class="dot g"></span><span class="dot m"></span>
+    <div class="hero-in">
+      <p class="brand">Angela Bruine de Bruin</p>
+      <span class="tag" id="tag"></span>
+      <h1 id="title"></h1>
+      <div class="intro" id="intro"></div>
+      <div class="sign">Liefs, Angela</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <form id="form" novalidate autocomplete="on">
+        <div class="again" id="again" hidden>Je hebt eerder al een ervaring met mij gedeeld, dankjewel! Wil je nog iets aanvullen? Dat mag natuurlijk altijd.</div>
+
+        <section class="sec" aria-labelledby="h-jij">
+          <h2 id="h-jij">Even <em>voorstellen</em></h2>
+          <div class="row">
+            <div class="f-name" id="f-name">
+              <label class="lbl" for="voornaam">Voornaam</label>
+              <input type="text" id="voornaam" name="voornaam" autocomplete="given-name" maxlength="50" required aria-describedby="e-name">
+              <p class="err" id="e-name">Vul je voornaam in.</p>
+            </div>
+            <div class="f-age" id="f-age">
+              <label class="lbl" for="leeftijd">Leeftijd</label>
+              <input type="text" id="leeftijd" name="leeftijd" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="optioneel" aria-describedby="e-age">
+              <p class="err" id="e-age">Vul een leeftijd in cijfers in.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="h-verhaal">
+          <h2 id="h-verhaal">Jouw <em>ervaring</em></h2>
+          <div class="note"><span class="i" aria-hidden="true">i</span><span><b>Alle vragen zijn optioneel.</b> Beantwoord er minstens één, gewoon de vraag die het makkelijkst voelt.</span></div>
+          <div id="questions"></div>
+          <p class="err" id="e-q" role="alert">Beantwoord minstens één vraag, dan weet ik wat de cursus jou heeft gebracht.</p>
+          <p class="tip">Noem liever geen bedragen of andere privégegevens. Je verhaal is ook zonder cijfers waardevol.</p>
+        </section>
+
+        <section class="sec" id="f-consent" aria-labelledby="h-toest">
+          <fieldset aria-describedby="e-consent">
+            <legend><h2 id="h-toest">Mag ik jouw ervaring <em>delen?</em></h2></legend>
+            <p class="sub">Ik lees alles zelf. Een review gebruik ik pas na mijn eigen goedkeuring en nooit zonder jouw toestemming.</p>
+            <label class="choice"><input type="radio" name="toestemming" value="naam"><span class="rd"></span><span class="t"><b>Ja,</b> met mijn voornaam en eventueel mijn opgegeven leeftijd.</span></label>
+            <label class="choice"><input type="radio" name="toestemming" value="anoniem"><span class="rd"></span><span class="t"><b>Ja,</b> maar liever anoniem.</span></label>
+            <label class="choice"><input type="radio" name="toestemming" value="nee"><span class="rd"></span><span class="t"><b>Nee,</b> mijn reactie is alleen bedoeld als persoonlijke feedback voor Angela.</span></label>
+          </fieldset>
+          <p class="err" id="e-consent">Kies of ik je ervaring mag delen.</p>
+        </section>
+
+        <div class="hp" aria-hidden="true">
+          <label for="website">Laat dit veld leeg</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="ts" id="ts" hidden></div>
+
+        <div class="alert" id="alert" role="alert"></div>
+
+        <div class="send">
+          <button type="submit" class="cta" id="btn">Deel mijn ervaring ❤️</button>
+        </div>
+        <p class="privacy" id="privacy"></p>
+      </form>
+
+      <div class="thanks" id="thanks" hidden tabindex="-1">
+        <div class="heart" aria-hidden="true">❤️</div>
+        <h2 id="thanks-title">Dankjewel!</h2>
+        <p id="thanks-text"></p>
+        <div class="sign">Liefs, Angela</div>
+      </div>
+    </div>
+  </main>
+  <footer>© Angela Bruine de Bruin</footer>
+</div>
+<noscript><p style="text-align:center;padding:20px;font-family:sans-serif">Zet JavaScript aan om dit formulier in te vullen.</p></noscript>
+<script>/*JS*/</script>
+</body>
+</html>

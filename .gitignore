@@ -1,0 +1,9 @@
+dist/
+preview/
+backend/
+test/
+*.gs
+*.csv
+*.xlsx
+.env*
+__pycache__/

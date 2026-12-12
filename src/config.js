@@ -1,0 +1,15 @@
+/*
+ * Testimonialbank – technische instellingen van de pagina
+ * Hier staan GEEN geheimen: het webadres van de Apps Script-koppeling is openbaar
+ * en de Turnstile "site key" is bedoeld om openbaar te zijn.
+ * De geheime Turnstile-sleutel staat alleen in Apps Script (Projectinstellingen → Scripteigenschappen).
+ */
+window.TB_CONFIG = {
+  // Webadres van de Apps Script-web-app (eindigt op /exec). Leeg = voorbeeldmodus, er wordt niets opgeslagen.
+  endpoint: "",
+  // Optioneel: Cloudflare Turnstile site key. Leeg = uit.
+  turnstileSiteKey: "",
+  // Contact voor privacyvragen
+  privacyEmail: "angela@angelabruinedebruin.nl",
+  formVersion: "2026-12-v1"
+};
