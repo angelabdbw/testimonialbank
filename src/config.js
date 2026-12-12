@@ -6,7 +6,7 @@
  */
 window.TB_CONFIG = {
   // Webadres van de Apps Script-web-app (eindigt op /exec). Leeg = voorbeeldmodus, er wordt niets opgeslagen.
-  endpoint: "",
+  endpoint: "https://script.google.com/macros/s/AKfycbyFWkBE1A8ET3QsiGOIIHnVuTu-Mgq7iYbCa12-OyZoGkSh_3EW0Tmf_sHv4iZUbqey/exec",
   // Cloudflare Turnstile site key (openbaar). De geheime sleutel staat alleen in Apps Script.
   turnstileSiteKey: "0x4AAAAAAGsZMiBh8NlY1_cZ",
   // Contact voor privacyvragen
