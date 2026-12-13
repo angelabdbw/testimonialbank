@@ -10,6 +10,6 @@ window.TB_CONFIG = {
   // Cloudflare Turnstile site key (openbaar). De geheime sleutel staat alleen in Apps Script.
   turnstileSiteKey: "0x4AAAAAAGsZMiBh8NlY1_cZ",
   // Contact voor privacyvragen
-  privacyEmail: "angela@angelabruinedebruin.nl",
+  privacyEmail: "angelabruinedebruin@gmail.com",
   formVersion: "2026-12-v1"
 };

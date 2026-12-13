@@ -9,7 +9,7 @@ import json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Moet gelijk zijn aan PRODUCTEN in Code.gs (Apps Script). Nieuw product? Eerst daar toevoegen.
 BEKENDE_PRODUCTEN = {"fsb", "fsu", "geldplan", "vermogensmoves", "training", "overig"}
-TOEGESTANE_MAIL = {"angela@angelabruinedebruin.nl"}
+TOEGESTANE_MAIL = {"angelabruinedebruin@gmail.com"}
 fouten = []
 
 # 1. products.js inlezen met Node, precies zoals de browser hem leest
